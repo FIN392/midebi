@@ -23,7 +23,7 @@ run_section() {
 DIR_ACTUAL="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 SCRIPT_NAME=$(basename -- "${BASH_SOURCE[0]}")
 LOG_FILE="$DIR_ACTUAL/${SCRIPT_NAME%.*}.log"
-SECTIONS=15
+SECTIONS=16
 
 # Evitar la instalación de paquetes recomendados y sugeridos
 run_section "1/$SECTIONS: CONFIGURAR APT (1s)" "$DIR_ACTUAL/aptconfig.sh"
@@ -64,28 +64,32 @@ dpkg-query -W -f='${Status}\t${Package}\t${Version}\n' gdm3 gnome* | grep -i "in
 run_section "9/$SECTIONS: CONFIGURAR GNOME (8s)" "$DIR_ACTUAL/gnomeconfig.sh"
 gsettings get org.gnome.shell enabled-extensions
 
-# Instalar Clipboard Indicator
-run_section "10/$SECTIONS: INSTALAR CLIPBOARD INDICATOR (1s)" "$DIR_ACTUAL/clipboard.sh"
-gsettings get org.gnome.shell enabled-extensions
-
 # Instalar desktop-icons-ng
-run_section "11/$SECTIONS: INSTALAR DESKTOP-ICONS-NG (1s)" "$DIR_ACTUAL/desktop-icons-ng.sh"
+run_section "10/$SECTIONS: INSTALAR DESKTOP-ICONS-NG (1s)" "$DIR_ACTUAL/desktop-icons-ng.sh"
 gsettings get org.gnome.shell enabled-extensions
 
 # Instalar dash-to-dock
-run_section "12/$SECTIONS: INSTALAR DASH-TO-DOCK (1s)" "$DIR_ACTUAL/dash-to-dock.sh"
+run_section "11/$SECTIONS: INSTALAR DASH-TO-DOCK (1s)" "$DIR_ACTUAL/dash-to-dock.sh"
+gsettings get org.gnome.shell enabled-extensions
+
+# Instalar Clipboard Indicator
+run_section "12/$SECTIONS: INSTALAR CLIPBOARD INDICATOR (1s)" "$DIR_ACTUAL/clipboard.sh"
 gsettings get org.gnome.shell enabled-extensions
 
 # Instalar Tiling Shell
 run_section "13/$SECTIONS: INSTALAR TILING SHELL (1s)" "$DIR_ACTUAL/tilingshell.sh"
 gsettings get org.gnome.shell enabled-extensions
 
+# Instalar Vitals
+run_section "14/$SECTIONS: INSTALAR VITALS (1s)" "$DIR_ACTUAL/vitals.sh"
+gsettings get org.gnome.shell enabled-extensions
+
 # Configurar usuario
-run_section "14/$SECTIONS: CONFIGURAR USUARIO (1s)" "$DIR_ACTUAL/userconfig.sh"
+run_section "15/$SECTIONS: CONFIGURAR USUARIO (1s)" "$DIR_ACTUAL/userconfig.sh"
 cat /etc/xdg/user-dirs.defaults
 
 # Instalar Snapper, btrfs-assistant y grub-btrfs
-run_section "15/$SECTIONS: INSTALAR SNAPPER (30s)" "$DIR_ACTUAL/snapper.sh"
+run_section "16/$SECTIONS: INSTALAR SNAPPER (30s)" "$DIR_ACTUAL/snapper.sh"
 dpkg-query -W -f='${Status}\t${Package}\t${Version}\n' snapper btrfs-assistant
 sudo snapper list-configs
 

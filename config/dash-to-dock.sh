@@ -3,8 +3,11 @@ set -Eeuo pipefail
 
 # Instalar dash-to-dock
 
-# Dash to dock
+# Instalar
 sudo apt-get install gnome-shell-extension-dashtodock -y
+gnome-extensions enable dash-to-dock@micxgx.gmail.com
+
+# Configurar
 gsettings set org.gnome.shell.extensions.dash-to-dock apply-custom-theme false
 gsettings set org.gnome.shell.extensions.dash-to-dock autohide-in-fullscreen false
 gsettings set org.gnome.shell.extensions.dash-to-dock background-color 'rgb(0,0,0)'
@@ -28,4 +31,3 @@ gsettings set org.gnome.shell.extensions.dash-to-dock show-apps-at-top false
 gsettings set org.gnome.shell.extensions.dash-to-dock show-mounts-network false
 gsettings set org.gnome.shell.extensions.dash-to-dock show-trash false
 gsettings set org.gnome.shell.extensions.dash-to-dock transparency-mode 'DYNAMIC'
-gnome-extensions enable dash-to-dock@micxgx.gmail.com
