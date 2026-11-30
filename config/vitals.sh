@@ -9,7 +9,6 @@ gnome-extensions install --force /tmp/vitals.zip
 cp ~/.local/share/gnome-shell/extensions/Vitals@CoreCoding.com/schemas/*.xml ~/.local/share/glib-2.0/schemas/
 glib-compile-schemas ~/.local/share/glib-2.0/schemas/
 gnome-extensions enable Vitals@CoreCoding.com
-rm --force /tmp/vitals.zip
 
 # Configurar
 gsettings set org.gnome.shell.extensions.vitals battery-colors "[]"

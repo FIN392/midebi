@@ -9,7 +9,6 @@ gnome-extensions install --force /tmp/tilingshell.zip
 cp ~/.local/share/gnome-shell/extensions/tilingshell@ferrarodomenico.com/schemas/*.xml ~/.local/share/glib-2.0/schemas/
 glib-compile-schemas ~/.local/share/glib-2.0/schemas/
 gnome-extensions enable tilingshell@ferrarodomenico.com
-rm --force /tmp/tilingshell.zip
 
 # Configurar
 LAYOUTS_JSON='[
