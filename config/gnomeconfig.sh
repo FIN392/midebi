@@ -30,20 +30,6 @@ gsettings set org.gnome.shell favorite-apps "[]"
 gsettings set org.gnome.desktop.app-folders folder-children "['']"
 gsettings reset org.gnome.shell app-picker-layout
 
-# Iconos en escritorio
-sudo apt-get install gnome-shell-extension-desktop-icons-ng -y
-gsettings set org.gnome.shell.extensions.ding show-volumes true
-gsettings set org.gnome.shell.extensions.ding show-trash false
-gsettings set org.gnome.shell.extensions.ding show-home false
-gsettings set org.gnome.shell.extensions.ding show-network-volumes true
-gnome-extensions enable ding@rastersoft.com
-
-# Dash to dock
-sudo apt-get install gnome-shell-extension-dashtodock -y
-gsettings set org.gnome.shell.extensions.dash-to-dock dock-position 'LEFT'
-gsettings set org.gnome.shell.extensions.dash-to-dock show-trash false
-gnome-extensions enable dash-to-dock@micxgx.gmail.com
-
 # Ventana de terminal
 PROFILE_UUID=$(gsettings get org.gnome.Terminal.ProfilesList default | tr -d "'")
 gsettings set org.gnome.Terminal.Legacy.Profile:/org/gnome/terminal/legacy/profiles:/:$PROFILE_UUID/ visible-name "$USER"
