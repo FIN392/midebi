@@ -6,9 +6,9 @@ set -Eeuo pipefail
 # Instalar
 curl -L -o /tmp/vitals.zip "https://github.com/corecoding/Vitals/releases/download/v86.0.1/vitals.zip"
 gnome-extensions install --force /tmp/vitals.zip
-cp ~/.local/share/gnome-shell/extensions/vitals@corecoding.com/schemas/*.xml ~/.local/share/glib-2.0/schemas/
+cp ~/.local/share/gnome-shell/extensions/Vitals@CoreCoding.com/schemas/*.xml ~/.local/share/glib-2.0/schemas/
 glib-compile-schemas ~/.local/share/glib-2.0/schemas/
-gnome-extensions enable vitals@corecoding.com
+gnome-extensions enable Vitals@CoreCoding.com
 rm --force /tmp/vitals.zip
 
 # Configurar
