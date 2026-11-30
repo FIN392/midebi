@@ -17,8 +17,6 @@ gsettings set org.gnome.shell.extensions.dash-to-dock dock-position 'LEFT'
 gsettings set org.gnome.shell.extensions.dash-to-dock height-fraction 0.90000000000000002
 gsettings set org.gnome.shell.extensions.dash-to-dock hide-tooltip false
 gsettings set org.gnome.shell.extensions.dash-to-dock hot-keys false
-gsettings set org.gnome.shell.extensions.dash-to-dock hotkeys-overlay true
-gsettings set org.gnome.shell.extensions.dash-to-dock hotkeys-show-dock true
 gsettings set org.gnome.shell.extensions.dash-to-dock intellihide-mode 'ALL_WINDOWS'
 gsettings set org.gnome.shell.extensions.dash-to-dock middle-click-action 'launch'
 gsettings set org.gnome.shell.extensions.dash-to-dock preferred-monitor -2
@@ -26,9 +24,6 @@ gsettings set org.gnome.shell.extensions.dash-to-dock preferred-monitor-by-conne
 gsettings set org.gnome.shell.extensions.dash-to-dock running-indicator-style 'DOTS'
 gsettings set org.gnome.shell.extensions.dash-to-dock shift-click-action 'minimize'
 gsettings set org.gnome.shell.extensions.dash-to-dock shift-middle-click-action 'launch'
-gsettings set org.gnome.shell.extensions.dash-to-dock shortcut ['<Super>q']
-gsettings set org.gnome.shell.extensions.dash-to-dock shortcut-text '<Super>q'
-gsettings set org.gnome.shell.extensions.dash-to-dock shortcut-timeout 2.0
 gsettings set org.gnome.shell.extensions.dash-to-dock show-apps-at-top false
 gsettings set org.gnome.shell.extensions.dash-to-dock show-mounts-network false
 gsettings set org.gnome.shell.extensions.dash-to-dock show-trash false

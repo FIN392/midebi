@@ -76,13 +76,13 @@ gsettings get org.gnome.shell enabled-extensions
 run_section "12/$SECTIONS: INSTALAR DASH-TO-DOCK (1s)" "$DIR_ACTUAL/dash-to-dock.sh"
 gsettings get org.gnome.shell enabled-extensions
 
-# Configurar usuario
-run_section "13/$SECTIONS: CONFIGURAR USUARIO (1s)" "$DIR_ACTUAL/userconfig.sh"
-cat /etc/xdg/user-dirs.defaults
-
 # Instalar Tiling Shell
-run_section "14/$SECTIONS: INSTALAR TILING SHELL (1s)" "$DIR_ACTUAL/tilingshell.sh"
+run_section "13/$SECTIONS: INSTALAR TILING SHELL (1s)" "$DIR_ACTUAL/tilingshell.sh"
 gsettings get org.gnome.shell enabled-extensions
+
+# Configurar usuario
+run_section "14/$SECTIONS: CONFIGURAR USUARIO (1s)" "$DIR_ACTUAL/userconfig.sh"
+cat /etc/xdg/user-dirs.defaults
 
 # Instalar Snapper, btrfs-assistant y grub-btrfs
 run_section "15/$SECTIONS: INSTALAR SNAPPER (30s)" "$DIR_ACTUAL/snapper.sh"
