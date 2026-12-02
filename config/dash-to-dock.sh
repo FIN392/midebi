@@ -12,7 +12,7 @@ gsettings set org.gnome.shell.extensions.dash-to-dock apply-custom-theme false
 gsettings set org.gnome.shell.extensions.dash-to-dock autohide-in-fullscreen false
 gsettings set org.gnome.shell.extensions.dash-to-dock background-color 'rgb(0,0,0)'
 gsettings set org.gnome.shell.extensions.dash-to-dock background-opacity 0.0
-gsettings set org.gnome.shell.extensions.dash-to-dock click-action 'focus-minimize-or-previews'
+gsettings set org.gnome.shell.extensions.dash-to-dock click-action 'previews'
 gsettings set org.gnome.shell.extensions.dash-to-dock custom-background-color true
 gsettings set org.gnome.shell.extensions.dash-to-dock dash-max-icon-size 48
 gsettings set org.gnome.shell.extensions.dash-to-dock disable-overview-on-startup false
