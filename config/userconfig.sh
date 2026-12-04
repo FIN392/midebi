@@ -4,21 +4,19 @@ set -Eeuo pipefail
 # Configurar usuario
 
 # Modificaciones en .bashrc
-BLOQUE="
+cat << 'EOF' >> ~/.bashrc
 # Configuraciones personales
 # 'ls' a mi gusto
 alias ls='ls -l --color=auto --all --time-style=long-iso'
 # 'nano' con Modern Bindings
 alias nano='nano -/'
-"
-echo "$BLOQUE" >> ~/.bashrc
+EOF
 
 # Configuración de nano
 mkdir -p ~/.config/nano
-BLOQUE="
+cat << 'EOF' | tee ~/.config/nano/nanorc > /dev/null
 # Números de línea
 set linenumbers
-set numbercolor lightblack,black
 # Ajuste de línea suave
 set softwrap
 set atblanks
@@ -40,8 +38,6 @@ set positionlog
 set minibar
 # Columna guía a 80 caracteres
 # set guidestripe 80
-# Colores del resaltado de búsqueda
-set spotlightcolor black,lightyellow
 # Tema oscuro completo
 set titlecolor bold,white,black
 set statuscolor white,black
@@ -50,12 +46,11 @@ set selectedcolor lightwhite,blue
 set numbercolor lightblack,black
 set spotlightcolor black,lightyellow
 # Incluir syntax highlighting
-include \"/usr/share/nano/*.nanorc\"
-"
-echo "$BLOQUE" >> ~/.config/nano/nanorc
+include "/usr/share/nano/*.nanorc"
+EOF
 
 # Eliminar directorios innecesarios
-sudo cat << 'EOF' | sudo tee /etc/xdg/user-dirs.defaults > /dev/null
+cat << 'EOF' | sudo tee /etc/xdg/user-dirs.defaults > /dev/null
 # Default settings for user directories
 #
 # The values are relative pathnames from the home directory and
