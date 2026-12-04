@@ -16,8 +16,6 @@ echo "$BLOQUE" >> ~/.bashrc
 # Configuración de nano
 mkdir -p ~/.config/nano
 BLOQUE="
-# Atajos de teclado estandar
-set modernbindings
 # Números de línea
 set linenumbers
 set numbercolor lightblack,black
