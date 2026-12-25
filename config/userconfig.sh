@@ -10,6 +10,13 @@ cat << 'EOF' >> ~/.bashrc
 alias ls='ls -l --color=auto --all --time-style=long-iso'
 # 'nano' con Modern Bindings
 alias nano='nano -/'
+# Configuración de terminal
+shopt -s histappend
+export HISTSIZE=50000
+export HISTFILESIZE=100000
+export HISTCONTROL="ignorespace:ignoredups:erasedups"
+export HISTIGNORE="ls:cd:clear:exit:pwd"
+export HISTTIMEFORMAT="%F %T "
 EOF
 
 # Configuración de nano
@@ -68,3 +75,4 @@ DOCUMENTS=Documents
 #PICTURES=Documents/Pictures
 #VIDEOS=Documents/Videos
 EOF
+
